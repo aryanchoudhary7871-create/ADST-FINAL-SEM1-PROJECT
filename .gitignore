@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+data/esports.db-wal
+data/esports.db-shm
+models/*.pkl
+models/*/*.pkl
+models/**/*.pkl
+!models/.gitkeep
+data/processed/*.csv
+!data/processed/.gitkeep

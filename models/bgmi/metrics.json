@@ -1,0 +1,475 @@
+{
+  "status": "trained",
+  "game": "BGMI",
+  "dataset_rows": 864,
+  "tournament_count": 3,
+  "team_count": 34,
+  "player_count": 0,
+  "match_count": 54,
+  "date_min": "2026-03-27 00:00:00+00:00",
+  "date_max": "2026-09-06 00:00:00+00:00",
+  "validation": "chronological holdout and date-grouped TimeSeriesSplit; current match outcomes excluded from predictor features",
+  "features": [
+    "team_id",
+    "tournament_id",
+    "stage",
+    "map",
+    "previous_drop_location",
+    "prior_matches",
+    "prior_placement_all",
+    "prior_placement_last5",
+    "prior_kills_all",
+    "prior_kills_last5",
+    "prior_damage_all",
+    "prior_damage_last5",
+    "prior_survival_time_all",
+    "prior_survival_time_last5",
+    "prior_total_points_all",
+    "prior_total_points_last5",
+    "prior_win_all",
+    "prior_win_last5",
+    "prior_top_5_all",
+    "prior_top_5_last5",
+    "prior_engagement_count_all",
+    "prior_engagement_count_last5",
+    "player_form_kills",
+    "player_form_assists",
+    "player_form_damage",
+    "player_form_survival_time",
+    "player_form_knocks",
+    "player_form_deaths",
+    "player_form_headshots",
+    "player_form_score",
+    "player_form_roster_count"
+  ],
+  "outcomes": {
+    "strategy": {
+      "selected_model": "Random Forest",
+      "comparisons": {
+        "Logistic Regression": {
+          "validation_cv_f1_weighted": 0.5296544357202126,
+          "test_accuracy": 0.484375,
+          "test_precision_weighted": 0.5446386534839925,
+          "test_recall_weighted": 0.484375,
+          "test_f1_weighted": 0.4738078345373236,
+          "confusion_matrix": [
+            [
+              55,
+              21,
+              2
+            ],
+            [
+              71,
+              37,
+              4
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "class_labels": [
+            "Aggressive",
+            "Balanced",
+            "Placement-focused"
+          ],
+          "classification_report": {
+            "Aggressive": {
+              "precision": 0.4365079365079365,
+              "recall": 0.7051282051282052,
+              "f1-score": 0.5392156862745098,
+              "support": 78.0
+            },
+            "Balanced": {
+              "precision": 0.6271186440677966,
+              "recall": 0.33035714285714285,
+              "f1-score": 0.4327485380116959,
+              "support": 112.0
+            },
+            "Placement-focused": {
+              "precision": 0.14285714285714285,
+              "recall": 0.5,
+              "f1-score": 0.2222222222222222,
+              "support": 2.0
+            },
+            "accuracy": 0.484375,
+            "macro avg": {
+              "precision": 0.4021612411442919,
+              "recall": 0.5118284493284494,
+              "f1-score": 0.3980621488361426,
+              "support": 192.0
+            },
+            "weighted avg": {
+              "precision": 0.5446386534839925,
+              "recall": 0.484375,
+              "f1-score": 0.4738078345373236,
+              "support": 192.0
+            }
+          },
+          "cv_folds": 4
+        },
+        "Random Forest": {
+          "validation_cv_f1_weighted": 0.6590266534462631,
+          "test_accuracy": 0.65625,
+          "test_precision_weighted": 0.6688660801564027,
+          "test_recall_weighted": 0.65625,
+          "test_f1_weighted": 0.6554361306324928,
+          "confusion_matrix": [
+            [
+              56,
+              22,
+              0
+            ],
+            [
+              42,
+              70,
+              0
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "class_labels": [
+            "Aggressive",
+            "Balanced",
+            "Placement-focused"
+          ],
+          "classification_report": {
+            "Aggressive": {
+              "precision": 0.5656565656565656,
+              "recall": 0.717948717948718,
+              "f1-score": 0.632768361581921,
+              "support": 78.0
+            },
+            "Balanced": {
+              "precision": 0.7526881720430108,
+              "recall": 0.625,
+              "f1-score": 0.6829268292682927,
+              "support": 112.0
+            },
+            "Placement-focused": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "accuracy": 0.65625,
+            "macro avg": {
+              "precision": 0.43944824589985876,
+              "recall": 0.44764957264957267,
+              "f1-score": 0.4385650636167379,
+              "support": 192.0
+            },
+            "weighted avg": {
+              "precision": 0.6688660801564027,
+              "recall": 0.65625,
+              "f1-score": 0.6554361306324928,
+              "support": 192.0
+            }
+          },
+          "cv_folds": 4
+        },
+        "Gradient Boosting": {
+          "validation_cv_f1_weighted": 0.6488155187902497,
+          "test_accuracy": 0.6927083333333334,
+          "test_precision_weighted": 0.6880671506352088,
+          "test_recall_weighted": 0.6927083333333334,
+          "test_f1_weighted": 0.681827731092437,
+          "confusion_matrix": [
+            [
+              40,
+              38,
+              0
+            ],
+            [
+              18,
+              93,
+              1
+            ],
+            [
+              0,
+              2,
+              0
+            ]
+          ],
+          "class_labels": [
+            "Aggressive",
+            "Balanced",
+            "Placement-focused"
+          ],
+          "classification_report": {
+            "Aggressive": {
+              "precision": 0.6896551724137931,
+              "recall": 0.5128205128205128,
+              "f1-score": 0.5882352941176471,
+              "support": 78.0
+            },
+            "Balanced": {
+              "precision": 0.6992481203007519,
+              "recall": 0.8303571428571429,
+              "f1-score": 0.7591836734693878,
+              "support": 112.0
+            },
+            "Placement-focused": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "accuracy": 0.6927083333333334,
+            "macro avg": {
+              "precision": 0.4629677642381817,
+              "recall": 0.4477258852258852,
+              "f1-score": 0.4491396558623449,
+              "support": 192.0
+            },
+            "weighted avg": {
+              "precision": 0.6880671506352088,
+              "recall": 0.6927083333333334,
+              "f1-score": 0.681827731092437,
+              "support": 192.0
+            }
+          },
+          "cv_folds": 4
+        }
+      },
+      "cutoff_date": "2026-09-05 00:00:00+00:00",
+      "train_rows": 570,
+      "test_rows": 192,
+      "class_distribution_train": {
+        "Balanced": 394,
+        "Aggressive": 161,
+        "Placement-focused": 15
+      },
+      "class_distribution_test": {
+        "Balanced": 112,
+        "Aggressive": 78,
+        "Placement-focused": 2
+      },
+      "label_method": "Training-only outcome quartiles: high kills/engagements -> Aggressive; top-quartile placement with below-median kills -> Placement-focused; remaining observations -> Balanced.",
+      "feature_importance": [
+        {
+          "feature": "map",
+          "importance": 0.9409436085916714,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_matches",
+          "importance": 0.04522236138138506,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_win_all",
+          "importance": 0.013834030026943542,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "team_id",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "tournament_id",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "stage",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "previous_drop_location",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_placement_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_placement_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_kills_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_kills_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_damage_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_damage_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_survival_time_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_survival_time_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_total_points_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_total_points_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_win_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_top_5_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_top_5_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_engagement_count_all",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "prior_engagement_count_last5",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_kills",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_assists",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_damage",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_survival_time",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_knocks",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_deaths",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_headshots",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_score",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        },
+        {
+          "feature": "player_form_roster_count",
+          "importance": 0.0,
+          "method": "normalized holdout permutation importance"
+        }
+      ],
+      "model_file": "bgmi\\strategy_model.pkl"
+    },
+    "win": {
+      "model": "Calibrated Random Forest",
+      "cutoff_date": "2026-09-05 00:00:00+00:00",
+      "train_rows": 570,
+      "test_rows": 192,
+      "accuracy": 0.9375,
+      "roc_auc": 0.5060185185185184,
+      "log_loss": 0.2409016208453371,
+      "brier_score": 0.06009958922849451,
+      "calibration_curve": {
+        "observed_rate": [
+          0.041666666666666664,
+          0.041666666666666664,
+          0.16666666666666666,
+          0.0,
+          0.08333333333333333,
+          0.0,
+          0.125,
+          0.041666666666666664
+        ],
+        "mean_predicted_probability": [
+          0.054921295874235714,
+          0.06392130817725862,
+          0.06969589359443296,
+          0.07523560554460014,
+          0.08099537271062197,
+          0.09014849581757055,
+          0.10494243844985753,
+          0.14285615955360256
+        ]
+      },
+      "model_file": "bgmi\\win_model.pkl"
+    },
+    "placement": {
+      "selected_model": "Random Forest Regressor",
+      "comparisons": {
+        "Random Forest Regressor": {
+          "cv_mae_mean": 3.751374730737857,
+          "test_mae": 3.9861066060018473,
+          "test_rmse": 4.742582951925046,
+          "cv_folds": 4
+        },
+        "Gradient Boosting Regressor": {
+          "cv_mae_mean": 3.8654063527397526,
+          "test_mae": 3.921811206540649,
+          "test_rmse": 4.613060877169558,
+          "cv_folds": 4
+        }
+      },
+      "cutoff_date": "2026-09-05 00:00:00+00:00",
+      "train_rows": 570,
+      "test_rows": 192,
+      "residual_quantiles": [
+        -5.77901461038961,
+        7.567914502164504
+      ],
+      "range_method": "10th\u201390th percentile of chronological holdout residuals",
+      "model_file": "bgmi\\placement_model.pkl"
+    }
+  },
+  "unavailable_outcomes": {
+    "drop": "Drop prediction is not defined for BGMI."
+  }
+}

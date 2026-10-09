@@ -1,0 +1,44 @@
+{
+  "BGIS_2026_RULEBOOK": {
+    "source_name": "KRAFTON India Esports \u2014 BGIS 2026 Official Competition Rules",
+    "source_url": "https://www.kraftonindiaesports.com/rulebook.pdf",
+    "accessed_date": "2026-10-03",
+    "data_type": "competition_rules_and_metadata",
+    "tournament": "BGIS 2026",
+    "official_source": true,
+    "contains_structured_match_statistics": false,
+    "usage_notes": "Used only to verify tournament format/context. It is not a team-match statistics dataset and is not used to train a model."
+  },
+  "KRAFTON_ESPORTS_HISTORY": {
+    "source_name": "KRAFTON India Esports \u2014 official esports event history",
+    "source_url": "https://krafton.in/esports/",
+    "accessed_date": "2026-10-03",
+    "data_type": "event_listing",
+    "tournament": "Multiple BGMI seasons",
+    "official_source": true,
+    "contains_structured_match_statistics": false,
+    "usage_notes": "Confirms event names/seasons only. No match-level data is imported."
+  },
+  "USER_SUPPLIED_PUBG_COMPETITION_ARCHIVE": {
+    "source_name": "PUBG Finish Placement Prediction (Kaggle competition archive supplied by user)",
+    "source_url": "https://www.kaggle.com/competitions/pubg-finish-placement-prediction/data",
+    "accessed_date": "2026-10-03",
+    "data_type": "generic PUBG PC player-match data",
+    "tournament": null,
+    "official_source": false,
+    "contains_structured_match_statistics": true,
+    "used_for_bgmi_training": false,
+    "usage_notes": "This is not BGMI professional tournament data, has no verified esports teams/tournament context, and is intentionally excluded from BGMI training. Review Kaggle's current terms and original dataset licensing before reuse."
+  },
+  "16SCORE_BGMI_2026_GRAND_FINALS": {
+    "source_name": "16score \u2014 BGIS, BMPS and BGMS 2026 Grand Finals match scorecards",
+    "source_url": "https://www.16score.com/bgmi-series/bgis-2026/points-table",
+    "accessed_date": "2026-10-04",
+    "data_type": "public match-by-match team scorecards",
+    "tournament": "BGIS 2026, BMPS 2026 and BGMI Masters Series Season 5 2026 Grand Finals",
+    "official_source": false,
+    "contains_structured_match_statistics": true,
+    "used_for_bgmi_training": true,
+    "usage_notes": "Third-party results source, attributed to 16score; not an official KRAFTON data feed. Public page terms do not grant a clear dataset redistribution license; verify terms before redistributing. Includes team rank, finish points, placement points, total points, map and match timestamp; no player-match or drop-location records. Team identity is matched across events by exact source label only; possible renamed rosters are not merged."
+  }
+}

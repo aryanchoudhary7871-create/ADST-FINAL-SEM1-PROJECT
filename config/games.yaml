@@ -1,0 +1,13 @@
+BGMI:
+  display_name: "Battlegrounds Mobile India"
+  enabled: true
+  data_status: "source_import_required"
+  battle_royale: true
+  maps: []
+  tournaments: []
+  strategy_prediction: true
+  drop_prediction: false
+  win_prediction: true
+  placement_prediction: true
+  strategy_features: [kills, placement_points]
+  adapter: "src.games.bgmi_adapter.BGMIAdapter"

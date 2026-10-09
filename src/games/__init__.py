@@ -1,0 +1,1 @@
+"""Game-specific input adapters."""

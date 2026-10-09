@@ -1,0 +1,93 @@
+body[data-theme="bgmi"] {
+  --bg: #12170f;
+  --panel: #1b2318;
+  --ink: #f0f0e6;
+  --muted: #a8ae99;
+  --mint: #c3d35a;
+  --line: #3a4430;
+  --gold: #e6b85e;
+  background-color: var(--bg);
+  background-image: repeating-linear-gradient(135deg, transparent 0 34px, #9baa0910 35px 36px), radial-gradient(ellipse at 82% 0%, #48542a66 0, transparent 34%);
+}
+
+body[data-theme="gunmetal"] {
+  --bg: #121415;
+  --panel: #202324;
+  --ink: #f0efeb;
+  --muted: #afb2ae;
+  --mint: #e06a4e;
+  --line: #454a48;
+  --gold: #d7b66b;
+  background-color: var(--bg);
+  background-image: repeating-linear-gradient(0deg, transparent 0 47px, #ffffff08 48px 49px), radial-gradient(ellipse at 85% 0%, #60423370 0, transparent 35%);
+}
+
+body[data-theme] .topbar {
+  background: #111713ed;
+  border-color: var(--line);
+}
+
+body[data-theme="gunmetal"] .topbar {
+  background: #17191aee;
+}
+
+body[data-theme] .brand-mark,
+body[data-theme] .button.primary {
+  background: var(--mint);
+}
+
+body[data-theme] .eyebrow,
+body[data-theme] .topbar nav a:hover,
+body[data-theme] .text-link:hover,
+body[data-theme] .result-card strong {
+  color: var(--mint);
+}
+
+body[data-theme] .stat-card,
+body[data-theme] .panel,
+body[data-theme] .result-card,
+body[data-theme] .game-card {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--panel) 92%, white 8%), var(--panel));
+  border-color: var(--line);
+}
+
+.theme-switch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 3px;
+  background: #0d1110;
+}
+
+.theme-switch button {
+  border: 0;
+  border-radius: 3px;
+  padding: 7px 9px;
+  background: transparent;
+  color: var(--muted);
+  font: 10px 'DM Mono', monospace;
+  cursor: pointer;
+}
+
+.theme-switch button[aria-pressed="true"] {
+  background: var(--mint);
+  color: #10140d;
+}
+
+.theme-switch button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .theme-switch {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .theme-switch {
+    margin: 0;
+  }
+}

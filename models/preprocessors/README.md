@@ -1,0 +1,1 @@
+Preprocessing is stored inside each serialized per-game sklearn pipeline to keep training and prediction transformations identical. This folder is reserved for future source-specific preprocessing artifacts.

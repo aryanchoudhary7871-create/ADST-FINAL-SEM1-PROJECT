@@ -1,0 +1,118 @@
+{
+  "project_dataset_status": "loaded_from_public_third_party_scorecards",
+  "last_checked": "2026-10-04",
+  "datasets": [
+    {
+      "dataset_id": "bgmi_2026_grand_finals_team_match_scorecards",
+      "source_id": "16SCORE_BGMI_2026_GRAND_FINALS",
+      "game": "BGMI",
+      "tournament": "BGIS 2026, BMPS 2026 and BGMI Masters Series Season 5 2026 Grand Finals",
+      "tournaments": [
+        "BGIS 2026 Grand Finals",
+        "BMPS 2026 Grand Finals",
+        "BGMI Masters Series Season 5 2026 Grand Finals"
+      ],
+      "date_range": [
+        "2026-03-27",
+        "2026-09-06"
+      ],
+      "collection_method": "setup_data.py retrieves and validates 54 public 16score match scorecards across three completed finals events",
+      "license_status": "unclear; attributed for local research; check source terms before redistribution",
+      "files": [
+        "tournaments.csv",
+        "teams.csv",
+        "matches.csv",
+        "team_match_stats.csv"
+      ],
+      "original_columns": [
+        "team name",
+        "match rank",
+        "finish points",
+        "placement points",
+        "total points",
+        "map",
+        "match start date"
+      ],
+      "transformed_columns": [
+        "tournament_id",
+        "team_id",
+        "match_id",
+        "placement",
+        "kills",
+        "placement_points",
+        "total_points",
+        "win",
+        "map",
+        "date"
+      ],
+      "transformations": [
+        "finish points are stored as kills, as labelled by source scorecard",
+        "win is derived from source match rank 1",
+        "team IDs are stable slugs of source team names",
+        "each match scorecard is checked for 16 teams, ranks 1\u201316, and points arithmetic"
+      ],
+      "source_urls": [
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-1/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-2/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-3/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-4/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-5/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-6/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-7/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-8/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-9/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-10/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-11/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-12/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-13/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-14/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-15/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-16/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-17/leaderboard",
+        "https://www.16score.com/bgmi-series/bgis-2026/grand-final/group-a/match-18/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-1/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-2/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-3/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-4/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-5/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-6/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-7/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-8/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-9/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-10/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-11/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-12/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-13/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-14/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-15/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-16/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-17/leaderboard",
+        "https://www.16score.com/bgmi-series/bmps-2026/grand-finals/group-a/match-18/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-1/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-2/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-3/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-4/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-5/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-6/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-7/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-8/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-9/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-10/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-11/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-12/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-13/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-14/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-15/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-16/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-17/leaderboard",
+        "https://www.16score.com/bgmi-series/bgms-2026/grand-finals/group-a/match-18/leaderboard"
+      ]
+    }
+  ],
+  "limitations": [
+    "Player-match stats are not present in the scorecards",
+    "Historical drop locations are not present",
+    "Third-party source reuse terms are unclear",
+    "Team name changes and roster continuity cannot be verified from scorecards alone"
+  ]
+}
