@@ -1,5 +1,7 @@
 # Machine Learning-Based Strategic Prediction in BGMI Esports
 
+[![CI](https://github.com/aryanchoudhary7871-create/ADST-FINAL-SEM1-PROJECT/actions/workflows/ci.yml/badge.svg)](https://github.com/aryanchoudhary7871-create/ADST-FINAL-SEM1-PROJECT/actions/workflows/ci.yml)
+
 BGMI-only Flask application with SQLite, source-aware validation, chronological team-match training, and tournament/team prediction flows. No esports statistics or metrics are fabricated.
 
 ## BGMI data and live-match cutoff
@@ -28,6 +30,16 @@ python -m venv venv
 venv\Scripts\activate
 python -m pip install -r requirements.txt
 ```
+
+## Tests and continuous integration
+
+Run the test suite from the project root:
+
+```powershell
+python -m pytest -q
+```
+
+GitHub Actions runs the same test suite on pushes and pull requests.
 
 ## Running Flask
 
