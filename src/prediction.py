@@ -26,6 +26,8 @@ def next_match_features(bundle, tournament_id, team_id, map_name="Unknown", stag
     frame=build_training_frame(bundle)
     hist=frame[frame["team_id"].astype(str)==str(team_id)].sort_values([c for c in ["date","match_number","tournament_id","match_id"] if c in frame])
     event_matches=bundle["matches"][bundle["matches"]["tournament_id"].astype(str)==str(tournament_id)].copy()
+    if event_matches.empty and len(hist)<MIN_HISTORY:
+        raise InsufficientHistoryError(f"Insufficient historical data: this team has {len(hist)} match records; at least {MIN_HISTORY} are required.")
     if event_matches.empty: raise ValueError("The selected tournament has no match records.")
     event_matches["match_number"] = pd.to_numeric(event_matches["match_number"], errors="coerce")
     if before_match_number is None:
@@ -166,4 +168,3 @@ def _load_global_importance(game="BGMI"):
     if not path.exists(): return []
     try: return json.loads(path.read_text(encoding="utf-8")).get("strategy",{}).get("feature_importance",[])[:8]
     except (OSError,ValueError): return []
-
